@@ -11,23 +11,24 @@ Robinhood, a Robinhood clone, is a website where users can interact with real-ti
 ## 2. Hosting on Heroku
 
 ## 3. Dashboard + Portfolio
-* Displays currently owned stocks
-* Displays portfolio and cash balance
-* Displays watchlist
-* Displays graph of portfolio performance
+* Displays currently owned stocks.
+* Displays portfolio and cash balance.
+* Displays watchlist.
+* Displays a graph of portfolio performance.
 
 ## 4. Stock Details
-* Displays information about stocks (i.e. description, CEO, employees...)
-* Shows real-time charts/ticker of current stock
+* Displays information about stocks (i.e. description, CEO, employees...).
+* Shows real-time charts/ticker of current stock.
+* Users are able to buy and sell stocks.
 
 ## 5. Watchlist 
-* Users can create watchlists
-* Users can add/remove stocks on a watchlist
+* Users can create watchlists.
+* Users can add/remove stocks on a watchlist.
 
 ## 6. Stock Search
-* Users can search for stocks by name or associated key words in a stock's description
+* Users can search for stocks by name or associated key words in a stock's description.
 
 ## Stretch Goals
-* Messaging feature when you buy/sell a stock
-* News relating to stocks
-* List tags
+* Messaging feature when you buy/sell a stock.
+* News relating to stocks.
+* List tags.
