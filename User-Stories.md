@@ -29,3 +29,27 @@
   - While on any page of the site:
     - I can log out of my account and be redirected to the landing page (with the options of signup and login).
     - So that I can easily log out to keep my information secure.
+
+### Navigation
+- As a logged in user, I want to have access to a navigation bar
+  - While on any page of the site:
+    - I can view my account information (logout), go to my portfolio, and search for stocks
+
+### Portfolio Dashboard
+- As a logged in user, I want to be able to view my portfolio, watchlist, and related news
+  - When I'm on the main portfolio page I want to have access to all of the following:
+    - So that I can view my portfolio performance and buying power
+    - deposit funds to my account
+    - select a stock to buy more or sell
+    - view and edit my stock watchlist
+    - view news and trending stocks
+
+### Search
+- As a logged in user, I want to be able to search for any stock
+  - While on any page, the search bar should appear in navigation
+    - So that I can input search criteria for a stock including name, ticker, or company information
+
+### Stock Detail Page 
+- As a logged in user, I want to be able to view individual stocks
+  - When I search for a stock or click on it in my portfolio or watchlist I want to view the following:
+    - The stock's trading history, description, key company statistics, and related news
