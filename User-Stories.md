@@ -41,7 +41,8 @@
     - So that I can view my portfolio performance and buying power
     - deposit funds to my account
     - select a stock to buy more or sell
-    - view and edit my stock watchlist
+    - view, edit, and delete my initial stock watchlist
+    - create, view, edit, and delete additional watchlists
     - view news and trending stocks
 
 ### Search
