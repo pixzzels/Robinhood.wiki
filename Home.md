@@ -11,7 +11,7 @@ List of actions a user should be able to take.
 ## [API Documentation](https://github.com/pixzzels/Robinhood/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend. 
 
-## [Database Schema](https://github.com/ssmall1/green_bnb/wiki/Database-Schema)
+## [Database Schema](https://github.com/pixzzels/Robinhood/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
 ## [Front-End Routes](https://github.com/pixzzels/Robinhood/wiki/Front-End-Routes)
