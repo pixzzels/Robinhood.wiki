@@ -24,6 +24,7 @@ Routes that return an HTML page that the user can interact with
 - CSS
 - Flask
 - PostgreSQL
+- Deployed with Docker
 - Hosting on Heroku
 
 ## API's Used:
