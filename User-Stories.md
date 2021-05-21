@@ -53,3 +53,4 @@
 - As a logged in user, I want to be able to view individual stocks
   - When I search for a stock or click on it in my portfolio or watchlist I want to view the following:
     - The stock's trading history, description, key company statistics, and related news
+  - So that I can also buy or sell (if I own shares) of said stock
